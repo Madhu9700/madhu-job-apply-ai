@@ -1,6 +1,138 @@
 {
-  "generatedAt": "2026-12-01T21:42:48.390Z",
-  "totalJobsFetched": 0,
-  "matchingJobs": 0,
-  "jobs": []
+  "generatedAt": "2026-12-03T02:46:32.039Z",
+  "totalJobsFetched": 33,
+  "matchingJobs": 6,
+  "jobs": [
+    {
+      "title": "Senior Test Engineer - Payments and Banking Domain",
+      "company": "Ernst & Young LLP ( EY India )",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 71,
+      "matchedSkills": [
+        "functional testing",
+        "defect management"
+      ],
+      "applyLink": "https://apna.co/job/chennai/bcm-functional-testing-1012686510",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual QA and Functional Test Engineer",
+      "company": "NTT DATA Group",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 88,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "playwright",
+        "test case",
+        "test scenarios",
+        "defect management",
+        "api testing"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/manual-qa-and-functional-test-engineer--bengaluru--e2a0e32f25f05d85f81b5358f5b34f446",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual QA and Functional Test Engineer",
+      "company": "NTT DATA Group",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 88,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "playwright",
+        "test case",
+        "test scenarios",
+        "defect management",
+        "api testing"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/manual-qa-and-functional-test-engineer--bengaluru--e2a0e32f25f05d85f81b5358f5b34f446",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual QA and Functional Test Engineer",
+      "company": "NTT DATA Group",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 88,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "playwright",
+        "test case",
+        "test scenarios",
+        "defect management",
+        "api testing"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/manual-qa-and-functional-test-engineer--bengaluru--e2a0e32f25f05d85f81b5358f5b34f446",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Test Engineer in Geology Domain",
+      "company": "DXC Luxoft",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 71,
+      "matchedSkills": [
+        "test case",
+        "defect management"
+      ],
+      "applyLink": "https://career.luxoft.com/jobs/test-engineer-in-geology-domain-29968",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Quality Assurance Engineer I, Amazon Leo",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 68,
+      "matchedSkills": [
+        "manual testing"
+      ],
+      "applyLink": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-i-amazon-leo-at-amazon-4496743149",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    }
+  ]
 }
