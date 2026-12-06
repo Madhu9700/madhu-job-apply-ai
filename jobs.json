@@ -1,18 +1,39 @@
 {
-  "generatedAt": "2026-12-05T12:19:26.703Z",
-  "totalJobsFetched": 21,
-  "matchingJobs": 1,
+  "generatedAt": "2026-12-06T12:17:26.225Z",
+  "totalJobsFetched": 10,
+  "matchingJobs": 2,
   "jobs": [
     {
-      "title": "QA Test Engineer Automation Playwright",
-      "company": "Hitachi Global",
+      "title": "Test Engineer (Performance testing) (Chennai)",
+      "company": "Wipro",
       "location": "Chennai, Tamil Nadu",
       "matchScore": 68,
       "matchedSkills": [
-        "playwright"
+        "test case"
       ],
-      "applyLink": "https://careers.hitachi.com/qa-test-engineer-automation-playwright/job/IRC308297",
+      "applyLink": "https://in.jobrapido.com/jobpreview/5542100421146836992",
       "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Oracle GTM Functional QA Engineer",
+      "company": "Inceptigon Solutions OPC",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 77,
+      "matchedSkills": [
+        "functional testing",
+        "regression testing",
+        "test case",
+        "test scenarios"
+      ],
+      "applyLink": "https://www.simplyhired.co.in/job/Jgn9xNDI1b1snabpqdFgMEKQANxbHkUpb4jUyGfBcOMdo1Z6LiGpRw",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
