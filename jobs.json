@@ -1,17 +1,23 @@
 {
-  "generatedAt": "2026-12-06T12:17:26.225Z",
-  "totalJobsFetched": 10,
-  "matchingJobs": 2,
+  "generatedAt": "2026-12-07T13:55:19.889Z",
+  "totalJobsFetched": 24,
+  "matchingJobs": 5,
   "jobs": [
     {
-      "title": "Test Engineer (Performance testing) (Chennai)",
-      "company": "Wipro",
+      "title": "QA Automation Engineer / SDET – AI-Driven Test Automation (Chennai)",
+      "company": "Predfut Technology Private",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 68,
+      "matchScore": 85,
       "matchedSkills": [
-        "test case"
+        "smoke testing",
+        "playwright",
+        "javascript",
+        "typescript",
+        "test case",
+        "test scenarios",
+        "api testing"
       ],
-      "applyLink": "https://in.jobrapido.com/jobpreview/5542100421146836992",
+      "applyLink": "https://in.jobrapido.com/jobpreview/1810296435363545088",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -22,18 +28,76 @@
       ]
     },
     {
-      "title": "Oracle GTM Functional QA Engineer",
-      "company": "Inceptigon Solutions OPC",
+      "title": "NFR Specialist / Non-Functional Test Engineer",
+      "company": "Wtilth Technologies",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 74,
+      "matchedSkills": [
+        "functional testing",
+        "playwright",
+        "typescript"
+      ],
+      "applyLink": "https://wtilth.com/careers/jobs/nfr-specialist-non-functional-test-engineer",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual Tester ( API and Database Testing) (Bengaluru)",
+      "company": "Intellicredence",
       "location": "Bengaluru, Karnataka",
       "matchScore": 77,
+      "matchedSkills": [
+        "manual testing",
+        "test case",
+        "test scenarios",
+        "api testing"
+      ],
+      "applyLink": "https://in.jobrapido.com/jobpreview/247244998968344576",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Senior QA Engineer - Automation Python",
+      "company": "Virtusa Consulting Services Pvt Ltd",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 80,
       "matchedSkills": [
         "functional testing",
         "regression testing",
         "test case",
-        "test scenarios"
+        "test scenarios",
+        "api testing"
       ],
-      "applyLink": "https://www.simplyhired.co.in/job/Jgn9xNDI1b1snabpqdFgMEKQANxbHkUpb4jUyGfBcOMdo1Z6LiGpRw",
-      "cityPriority": 1,
+      "applyLink": "https://in.jooble.org/rjdp/1924386819198322488",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Test Engineer - Power & Engineering",
+      "company": "Quest Global",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 65,
+      "matchedSkills": [],
+      "applyLink": "https://in.jooble.org/rjdp/4837495618822964916",
+      "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
