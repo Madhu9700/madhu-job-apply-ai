@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T13:55:19.889Z",
-  "totalJobsFetched": 24,
-  "matchingJobs": 5,
+  "generatedAt": "2026-12-08T14:43:08.757Z",
+  "totalJobsFetched": 47,
+  "matchingJobs": 7,
   "jobs": [
     {
       "title": "QA Automation Engineer / SDET – AI-Driven Test Automation (Chennai)",
@@ -28,17 +28,60 @@
       ]
     },
     {
-      "title": "NFR Specialist / Non-Functional Test Engineer",
-      "company": "Wtilth Technologies",
+      "title": "Tester III - Software Testing (SDET - Python, Playwright Automation) (Chennai)",
+      "company": "UST",
       "location": "Chennai, Tamil Nadu",
       "matchScore": 74,
       "matchedSkills": [
         "functional testing",
         "playwright",
-        "typescript"
+        "api testing"
       ],
-      "applyLink": "https://wtilth.com/careers/jobs/nfr-specialist-non-functional-test-engineer",
+      "applyLink": "https://www.kitjob.in/job/358747939/tester-iii-software-testing-sdet-python-playwright-automation-chennai",
       "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Automation Quality Assurance Engineer - Selenium/Playwright Testing",
+      "company": "SysMind",
+      "location": "Chennai, Tamil Nadu   (+2 others)",
+      "matchScore": 68,
+      "matchedSkills": [
+        "playwright"
+      ],
+      "applyLink": "https://www.hirist.com/j/automation-quality-assurance-engineer-seleniumplaywright-testing-1653525",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Functional Test Engineer (Manual QA)",
+      "company": "NTT DATA Global Delivery Services Ltd",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 88,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "playwright",
+        "test case",
+        "test scenarios",
+        "defect management",
+        "api testing"
+      ],
+      "applyLink": "https://apna.co/job/bengaluru/technology-consultant-functional-test-1733844270",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
@@ -58,7 +101,7 @@
         "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://in.jobrapido.com/jobpreview/247244998968344576",
+      "applyLink": "https://www.shine.com/jobs/manual-tester-api-and-database-testing-bengaluru/intellicredence/20196162?jobtype=cr&position_in_results=1",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -69,19 +112,18 @@
       ]
     },
     {
-      "title": "Senior QA Engineer - Automation Python",
-      "company": "Virtusa Consulting Services Pvt Ltd",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 80,
+      "title": "Manual Tester ( API and Database Testing) (Bengaluru)",
+      "company": "Intellicredence",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 77,
       "matchedSkills": [
-        "functional testing",
-        "regression testing",
+        "manual testing",
         "test case",
         "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://in.jooble.org/rjdp/1924386819198322488",
-      "cityPriority": 2,
+      "applyLink": "https://www.shine.com/jobs/manual-tester-api-and-database-testing-bengaluru/intellicredence/20196162",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
@@ -91,13 +133,16 @@
       ]
     },
     {
-      "title": "Test Engineer - Power & Engineering",
-      "company": "Quest Global",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 65,
-      "matchedSkills": [],
-      "applyLink": "https://in.jooble.org/rjdp/4837495618822964916",
-      "cityPriority": 2,
+      "title": "Functional Testing Engineer (SAP LiveCompare)",
+      "company": "ERPTREE Consulting Services Pvt Ltd",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 71,
+      "matchedSkills": [
+        "functional testing",
+        "regression testing"
+      ],
+      "applyLink": "https://in.linkedin.com/jobs/view/functional-testing-engineer-sap-livecompare-at-erptree-consulting-services-pvt-ltd-4499819299",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
