@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T14:43:08.757Z",
-  "totalJobsFetched": 47,
-  "matchingJobs": 7,
+  "generatedAt": "2026-12-09T17:05:25.115Z",
+  "totalJobsFetched": 73,
+  "matchingJobs": 11,
   "jobs": [
     {
       "title": "QA Automation Engineer / SDET – AI-Driven Test Automation (Chennai)",
@@ -28,16 +28,54 @@
       ]
     },
     {
-      "title": "Tester III - Software Testing (SDET - Python, Playwright Automation) (Chennai)",
-      "company": "UST",
+      "title": "Testing & QA Automation Developer",
+      "company": "Atna.AI",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 74,
+      "matchScore": 77,
       "matchedSkills": [
-        "functional testing",
+        "manual testing",
         "playwright",
-        "api testing"
+        "javascript",
+        "typescript"
       ],
-      "applyLink": "https://www.kitjob.in/job/358747939/tester-iii-software-testing-sdet-python-playwright-automation-chennai",
+      "applyLink": "https://in.linkedin.com/jobs/view/testing-qa-automation-developer-at-atna-ai-4499099847",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual Quality Assurance Engineer",
+      "company": "Accenture",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 71,
+      "matchedSkills": [
+        "manual testing",
+        "test case"
+      ],
+      "applyLink": "https://in.jooble.org/rjdp/-1326172860124238099",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Test Engineer (Performance testing) (Chennai)",
+      "company": "Wipro",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 68,
+      "matchedSkills": [
+        "test case"
+      ],
+      "applyLink": "https://www.shine.com/jobs/test-engineer-performance-testing-chennai/wipro/20198375",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -101,27 +139,6 @@
         "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://www.shine.com/jobs/manual-tester-api-and-database-testing-bengaluru/intellicredence/20196162?jobtype=cr&position_in_results=1",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Manual Tester ( API and Database Testing) (Bengaluru)",
-      "company": "Intellicredence",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 77,
-      "matchedSkills": [
-        "manual testing",
-        "test case",
-        "test scenarios",
-        "api testing"
-      ],
       "applyLink": "https://www.shine.com/jobs/manual-tester-api-and-database-testing-bengaluru/intellicredence/20196162",
       "cityPriority": 1,
       "roleMatch": true,
@@ -143,6 +160,68 @@
       ],
       "applyLink": "https://in.linkedin.com/jobs/view/functional-testing-engineer-sap-livecompare-at-erptree-consulting-services-pvt-ltd-4499819299",
       "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Oracle PLM Test Engineer / Functional Tester",
+      "company": "PruTech Solutions India",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 80,
+      "matchedSkills": [
+        "functional testing",
+        "playwright",
+        "test case",
+        "test scenarios",
+        "defect management"
+      ],
+      "applyLink": "https://www.simplyhired.co.in/job/Wnpxr7umVflhJya6ytH-K6gpw6W5ZcqcKuGexIvcPKNqDIqhZHXFMw",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Qa Automation Engineer / Sdet Python / Typescript Hyderabad",
+      "company": "Capgemini",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 74,
+      "matchedSkills": [
+        "manual testing",
+        "regression testing",
+        "typescript"
+      ],
+      "applyLink": "https://www.shine.com/jobs/qa-automation-engineer-sdet-python-typescript-hyderabad/capgemini/20192033?jobtype=cr&position_in_results=16",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Qa Automation Engineer / Sdet Python / Typescript Hyderabad",
+      "company": "Capgemini",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 74,
+      "matchedSkills": [
+        "manual testing",
+        "regression testing",
+        "typescript"
+      ],
+      "applyLink": "https://www.shine.com/jobs/qa-automation-engineer-sdet-python-typescript-hyderabad/capgemini/20192033?jobtype=cr&position_in_results=16",
+      "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
