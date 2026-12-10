@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-09T17:05:25.115Z",
-  "totalJobsFetched": 73,
+  "generatedAt": "2026-12-10T18:39:05.406Z",
+  "totalJobsFetched": 65,
   "matchingJobs": 11,
   "jobs": [
     {
-      "title": "QA Automation Engineer / SDET – AI-Driven Test Automation (Chennai)",
-      "company": "Predfut Technology Private",
+      "title": "Quality Assurance Test Analyst - Automation/Manual Testing",
+      "company": "DEVCARE SOLUTIONS PRIVATE LIMITED",
       "location": "Chennai, Tamil Nadu",
       "matchScore": 85,
       "matchedSkills": [
-        "smoke testing",
+        "manual testing",
+        "functional testing",
+        "regression testing",
         "playwright",
-        "javascript",
-        "typescript",
         "test case",
         "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://in.jobrapido.com/jobpreview/1810296435363545088",
+      "applyLink": "https://www.hirist.tech/j/quality-assurance-test-analyst-automationmanual-testing-1678200",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -49,15 +49,17 @@
       ]
     },
     {
-      "title": "Manual Quality Assurance Engineer",
-      "company": "Accenture",
+      "title": "Testing & QA Automation Developer",
+      "company": "Atna.AI",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 71,
+      "matchScore": 77,
       "matchedSkills": [
         "manual testing",
-        "test case"
+        "playwright",
+        "javascript",
+        "typescript"
       ],
-      "applyLink": "https://in.jooble.org/rjdp/-1326172860124238099",
+      "applyLink": "https://in.linkedin.com/jobs/view/testing-qa-automation-developer-at-atna-ai-4499099847",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -68,32 +70,14 @@
       ]
     },
     {
-      "title": "Test Engineer (Performance testing) (Chennai)",
-      "company": "Wipro",
+      "title": "Playwright Automation Tester",
+      "company": "Cognizant",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 68,
-      "matchedSkills": [
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/test-engineer-performance-testing-chennai/wipro/20198375",
-      "cityPriority": 0,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Automation Quality Assurance Engineer - Selenium/Playwright Testing",
-      "company": "SysMind",
-      "location": "Chennai, Tamil Nadu   (+2 others)",
       "matchScore": 68,
       "matchedSkills": [
         "playwright"
       ],
-      "applyLink": "https://www.hirist.com/j/automation-quality-assurance-engineer-seleniumplaywright-testing-1653525",
+      "applyLink": "https://in.jooble.org/jdp/4694855811621483604",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -104,21 +88,17 @@
       ]
     },
     {
-      "title": "Functional Test Engineer (Manual QA)",
-      "company": "NTT DATA Global Delivery Services Ltd",
+      "title": "Manual Testing Engineer - Regression Testing, Functional Testing, System Testing",
+      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
       "location": "Bengaluru, Karnataka",
-      "matchScore": 88,
+      "matchScore": 77,
       "matchedSkills": [
         "manual testing",
         "functional testing",
         "regression testing",
-        "playwright",
-        "test case",
-        "test scenarios",
-        "defect management",
-        "api testing"
+        "test case"
       ],
-      "applyLink": "https://apna.co/job/bengaluru/technology-consultant-functional-test-1733844270",
+      "applyLink": "https://www.shine.com/jobs/manual-testing-engineer-regression-testing-functional-testing-system-testing/excelon-solutions-private-limited/20211404",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -129,17 +109,17 @@
       ]
     },
     {
-      "title": "Manual Tester ( API and Database Testing) (Bengaluru)",
-      "company": "Intellicredence",
+      "title": "Manual Testing Engineer - Regression Testing, Functional Testing, System Testing",
+      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
       "location": "Bengaluru, Karnataka",
       "matchScore": 77,
       "matchedSkills": [
         "manual testing",
-        "test case",
-        "test scenarios",
-        "api testing"
+        "functional testing",
+        "regression testing",
+        "test case"
       ],
-      "applyLink": "https://www.shine.com/jobs/manual-tester-api-and-database-testing-bengaluru/intellicredence/20196162",
+      "applyLink": "https://www.shine.com/jobs/manual-testing-engineer-regression-testing-functional-testing-system-testing/excelon-solutions-private-limited/20211404",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -169,18 +149,41 @@
       ]
     },
     {
-      "title": "Oracle PLM Test Engineer / Functional Tester",
-      "company": "PruTech Solutions India",
+      "title": "QA / Test Engineer",
+      "company": "Invertio",
       "location": "Hyderabad, Telangana",
-      "matchScore": 80,
+      "matchScore": 85,
       "matchedSkills": [
+        "manual testing",
         "functional testing",
+        "regression testing",
         "playwright",
         "test case",
+        "bug tracking",
+        "api testing"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/qa-test-engineer--hyderabad--efdff659ebc918b3a011f0c3ddc0d6a06",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual QA Engineer (Web3)",
+      "company": "Koundinyasa Technology Services",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 77,
+      "matchedSkills": [
+        "regression testing",
+        "test case",
         "test scenarios",
-        "defect management"
+        "api testing"
       ],
-      "applyLink": "https://www.simplyhired.co.in/job/Wnpxr7umVflhJya6ytH-K6gpw6W5ZcqcKuGexIvcPKNqDIqhZHXFMw",
+      "applyLink": "https://www.jobleads.com/in/job/manual-qa-engineer-web3--hyderabad--e32236fc8ec5a0de68f6c604ba874500c",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -191,16 +194,16 @@
       ]
     },
     {
-      "title": "Qa Automation Engineer / Sdet Python / Typescript Hyderabad",
-      "company": "Capgemini",
+      "title": "Specialist, Infrastructure Engineering - Playwright automation",
+      "company": "MSD",
       "location": "Hyderabad, Telangana",
       "matchScore": 74,
       "matchedSkills": [
         "manual testing",
-        "regression testing",
-        "typescript"
+        "playwright",
+        "javascript"
       ],
-      "applyLink": "https://www.shine.com/jobs/qa-automation-engineer-sdet-python-typescript-hyderabad/capgemini/20192033?jobtype=cr&position_in_results=16",
+      "applyLink": "https://jobs.msd.com/gb/en/job/R428968/Specialist-Infrastructure-Engineering-Playwright-automation",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -211,16 +214,16 @@
       ]
     },
     {
-      "title": "Qa Automation Engineer / Sdet Python / Typescript Hyderabad",
-      "company": "Capgemini",
+      "title": "Specialist, Infrastructure Engineering - Playwright automation (Hyderabad)",
+      "company": "Msd",
       "location": "Hyderabad, Telangana",
       "matchScore": 74,
       "matchedSkills": [
         "manual testing",
-        "regression testing",
-        "typescript"
+        "playwright",
+        "javascript"
       ],
-      "applyLink": "https://www.shine.com/jobs/qa-automation-engineer-sdet-python-typescript-hyderabad/capgemini/20192033?jobtype=cr&position_in_results=16",
+      "applyLink": "https://in.jobrapido.com/jobpreview/8447132513939226624",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
