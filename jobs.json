@@ -1,24 +1,78 @@
 {
-  "generatedAt": "2026-12-10T18:39:05.406Z",
-  "totalJobsFetched": 65,
-  "matchingJobs": 11,
+  "generatedAt": "2026-12-11T19:55:12.716Z",
+  "totalJobsFetched": 78,
+  "matchingJobs": 18,
   "jobs": [
     {
-      "title": "Quality Assurance Test Analyst - Automation/Manual Testing",
-      "company": "DEVCARE SOLUTIONS PRIVATE LIMITED",
+      "title": "Testing & QA Automation Developer",
+      "company": "Atna.AI",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 85,
+      "matchScore": 77,
       "matchedSkills": [
         "manual testing",
-        "functional testing",
-        "regression testing",
         "playwright",
-        "test case",
+        "javascript",
+        "typescript"
+      ],
+      "applyLink": "https://in.linkedin.com/jobs/view/testing-qa-automation-developer-at-atna-ai-4499099847",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Test Engineer - Web and Mobile Applications",
+      "company": "Assa Abloy India Pvt Ltd",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 71,
+      "matchedSkills": [
+        "functional testing",
+        "test case"
+      ],
+      "applyLink": "https://bebee.com/in/jobs/test-engineer-web-and-mobile-applications-assa-abloy-india-pvt-ltd-chennai--techmap_in_1479163146",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Network Test engineer",
+      "company": "Capgemini Engineering",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 65,
+      "matchedSkills": [],
+      "applyLink": "https://in.linkedin.com/jobs/view/network-test-engineer-at-capgemini-engineering-4500694645",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Playwright Automation Tester Bengaluru (India)",
+      "company": "Cognizant",
+      "location": "Bengaluru, Karnataka  (+1 other)",
+      "matchScore": 80,
+      "matchedSkills": [
+        "playwright",
+        "javascript",
+        "typescript",
         "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://www.hirist.tech/j/quality-assurance-test-analyst-automationmanual-testing-1678200",
-      "cityPriority": 0,
+      "applyLink": "https://in.jobrapido.com/jobpreview/7462270262126313472",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
@@ -28,18 +82,18 @@
       ]
     },
     {
-      "title": "Testing & QA Automation Developer",
-      "company": "Atna.AI",
-      "location": "Chennai, Tamil Nadu",
+      "title": "Manual Tester - Functional Tester, LOS, LMS",
+      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
+      "location": "Bengaluru, Karnataka",
       "matchScore": 77,
       "matchedSkills": [
         "manual testing",
-        "playwright",
-        "javascript",
-        "typescript"
+        "functional testing",
+        "regression testing",
+        "test case"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/testing-qa-automation-developer-at-atna-ai-4499099847",
-      "cityPriority": 0,
+      "applyLink": "https://www.shine.com/jobs/manual-tester-functional-tester-los-lms/excelon-solutions-private-limited/20211398",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
@@ -49,36 +103,18 @@
       ]
     },
     {
-      "title": "Testing & QA Automation Developer",
-      "company": "Atna.AI",
-      "location": "Chennai, Tamil Nadu",
+      "title": "Manual Testing Engineer - Regression Testing, Functional Testing, System Testing",
+      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
+      "location": "Bengaluru, Karnataka",
       "matchScore": 77,
       "matchedSkills": [
         "manual testing",
-        "playwright",
-        "javascript",
-        "typescript"
+        "functional testing",
+        "regression testing",
+        "test case"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/testing-qa-automation-developer-at-atna-ai-4499099847",
-      "cityPriority": 0,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Playwright Automation Tester",
-      "company": "Cognizant",
-      "location": "Chennai, Tamil Nadu",
-      "matchScore": 68,
-      "matchedSkills": [
-        "playwright"
-      ],
-      "applyLink": "https://in.jooble.org/jdp/4694855811621483604",
-      "cityPriority": 0,
+      "applyLink": "https://www.shine.com/jobs/manual-testing-engineer-regression-testing-functional-testing-system-testing/excelon-solutions-private-limited/20211404",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
@@ -130,15 +166,36 @@
       ]
     },
     {
-      "title": "Functional Testing Engineer (SAP LiveCompare)",
-      "company": "ERPTREE Consulting Services Pvt Ltd",
+      "title": "Manual Tester - Functional Tester, LOS, LMS",
+      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 77,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "test case"
+      ],
+      "applyLink": "https://www.shine.com/jobs/manual-tester-functional-tester-los-lms/excelon-solutions-private-limited/20211398",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Functional Testing Engineer Sap Livecompare Bengaluru",
+      "company": "Erptree Consulting Services",
       "location": "Bengaluru, Karnataka",
       "matchScore": 71,
       "matchedSkills": [
         "functional testing",
         "regression testing"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/functional-testing-engineer-sap-livecompare-at-erptree-consulting-services-pvt-ltd-4499819299",
+      "applyLink": "https://www.kitjob.in/job/359688825/functional-testing-engineer-sap-livecompare-bengaluru",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -149,20 +206,35 @@
       ]
     },
     {
-      "title": "QA / Test Engineer",
-      "company": "Invertio",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 85,
+      "title": "Senior Software Quality Assurance Engineer - Playwright",
+      "company": "SCIENTIFIC GAMES",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 71,
       "matchedSkills": [
-        "manual testing",
-        "functional testing",
-        "regression testing",
         "playwright",
+        "typescript"
+      ],
+      "applyLink": "https://in.linkedin.com/jobs/view/senior-software-quality-assurance-engineer-playwright-at-scientific-games-4484944014",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual Tester  Fresher (QA Engineer) (Hyderabad)",
+      "company": "Important Company of the Sector",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 74,
+      "matchedSkills": [
         "test case",
-        "bug tracking",
+        "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://www.jobleads.com/in/job/qa-test-engineer--hyderabad--efdff659ebc918b3a011f0c3ddc0d6a06",
+      "applyLink": "https://in.jobrapido.com/jobpreview/5279519778665398272",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -173,17 +245,16 @@
       ]
     },
     {
-      "title": "Manual QA Engineer (Web3)",
-      "company": "Koundinyasa Technology Services",
+      "title": "Manual Tester  Fresher (QA Engineer) (Hyderabad)",
+      "company": "Important Company of the Sector",
       "location": "Hyderabad, Telangana",
-      "matchScore": 77,
+      "matchScore": 74,
       "matchedSkills": [
-        "regression testing",
         "test case",
         "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://www.jobleads.com/in/job/manual-qa-engineer-web3--hyderabad--e32236fc8ec5a0de68f6c604ba874500c",
+      "applyLink": "https://in.jobrapido.com/jobpreview/5279519778665398272",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -224,6 +295,64 @@
         "javascript"
       ],
       "applyLink": "https://in.jobrapido.com/jobpreview/8447132513939226624",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Trainer -Selenium & Playwright Automation",
+      "company": "Nareshit",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 74,
+      "matchedSkills": [
+        "manual testing",
+        "playwright",
+        "api testing"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/trainer-selenium-playwright-automation--hyderabad--edeceaf916d43cd2d8c7e84ba52d9d66a",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Mid-Level QA Engineer",
+      "company": "Insight Global",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 71,
+      "matchedSkills": [
+        "playwright",
+        "test case"
+      ],
+      "applyLink": "https://bebee.com/in/jobs/mid-level-qa-engineer-insight-global-hyderabad--techmap_in_E16C7563A1B84691888FBF0DDF82F5EF",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Engineer - Software Testing, Manual Testing",
+      "company": "SV PROFESSIONAL CORPORATE SERVICES PRIVATE LIMITED",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 71,
+      "matchedSkills": [
+        "manual testing",
+        "test case"
+      ],
+      "applyLink": "https://www.shine.com/jobs/qa-engineer-software-testing-manual-testing/sv-professional-corporate-services-private-limited/20216200",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
