@@ -1,20 +1,46 @@
 {
-  "generatedAt": "2026-12-11T19:55:12.716Z",
-  "totalJobsFetched": 78,
+  "generatedAt": "2026-12-12T18:38:42.616Z",
+  "totalJobsFetched": 63,
   "matchingJobs": 18,
   "jobs": [
     {
-      "title": "Testing & QA Automation Developer",
-      "company": "Atna.AI",
+      "title": "Quality Assurance Test Analyst - Automation/Manual Testing",
+      "company": "DEVCARE SOLUTIONS PRIVATE LIMITED",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 77,
+      "matchScore": 85,
       "matchedSkills": [
         "manual testing",
+        "functional testing",
+        "regression testing",
         "playwright",
-        "javascript",
-        "typescript"
+        "test case",
+        "test scenarios",
+        "api testing"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/testing-qa-automation-developer-at-atna-ai-4499099847",
+      "applyLink": "https://www.hirist.com/j/quality-assurance-test-analyst-automationmanual-testing-1678200",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Manual Tester - Loan Management System LMS Immediate Joiner ONLY",
+      "company": "Independent Recruitment Consultant (freelancer)",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 83,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "test case",
+        "test scenarios",
+        "defect management"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/manual-tester-loan-management-system-lms-immediate-joiner-only--chennai--e9dbcab1f59da1ff2435e9522c8c04566",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -82,17 +108,16 @@
       ]
     },
     {
-      "title": "Manual Tester - Functional Tester, LOS, LMS",
+      "title": "Manual Testing Specialist - Functional Testing, LOS, Loan Origination",
       "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
       "location": "Bengaluru, Karnataka",
-      "matchScore": 77,
+      "matchScore": 74,
       "matchedSkills": [
         "manual testing",
         "functional testing",
-        "regression testing",
         "test case"
       ],
-      "applyLink": "https://www.shine.com/jobs/manual-tester-functional-tester-los-lms/excelon-solutions-private-limited/20211398",
+      "applyLink": "https://www.shine.com/jobs/manual-testing-specialist-functional-testing-los-loan-origination/excelon-solutions-private-limited/20216199",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -103,80 +128,15 @@
       ]
     },
     {
-      "title": "Manual Testing Engineer - Regression Testing, Functional Testing, System Testing",
-      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
+      "title": "Senior Software Quality Assurance Engineer - Playwright",
+      "company": "SCIENTIFIC GAMES",
       "location": "Bengaluru, Karnataka",
-      "matchScore": 77,
+      "matchScore": 71,
       "matchedSkills": [
-        "manual testing",
-        "functional testing",
-        "regression testing",
-        "test case"
+        "playwright",
+        "typescript"
       ],
-      "applyLink": "https://www.shine.com/jobs/manual-testing-engineer-regression-testing-functional-testing-system-testing/excelon-solutions-private-limited/20211404",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Manual Testing Engineer - Regression Testing, Functional Testing, System Testing",
-      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 77,
-      "matchedSkills": [
-        "manual testing",
-        "functional testing",
-        "regression testing",
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/manual-testing-engineer-regression-testing-functional-testing-system-testing/excelon-solutions-private-limited/20211404",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Manual Testing Engineer - Regression Testing, Functional Testing, System Testing",
-      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 77,
-      "matchedSkills": [
-        "manual testing",
-        "functional testing",
-        "regression testing",
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/manual-testing-engineer-regression-testing-functional-testing-system-testing/excelon-solutions-private-limited/20211404",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Manual Tester - Functional Tester, LOS, LMS",
-      "company": "EXCELON SOLUTIONS PRIVATE LIMITED",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 77,
-      "matchedSkills": [
-        "manual testing",
-        "functional testing",
-        "regression testing",
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/manual-tester-functional-tester-los-lms/excelon-solutions-private-limited/20211398",
+      "applyLink": "https://in.linkedin.com/jobs/view/senior-software-quality-assurance-engineer-playwright-at-scientific-games-4484944014",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -225,6 +185,90 @@
       ]
     },
     {
+      "title": "QA Automation Test",
+      "company": "Mouri Tech",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 77,
+      "matchedSkills": [
+        "playwright",
+        "javascript",
+        "typescript",
+        "api testing"
+      ],
+      "applyLink": "https://www.mployee.me/jobs/view/qa-automation-test-in-hyderabad-at-mouri-tech--jid--11122602628737398/s1",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Automation Test",
+      "company": "Mouri Tech",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 77,
+      "matchedSkills": [
+        "playwright",
+        "javascript",
+        "typescript",
+        "api testing"
+      ],
+      "applyLink": "https://www.mployee.me/jobs/view/qa-automation-test-in-hyderabad-at-mouri-tech--jid--11122602628737398/s1",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Sr Hardware Test Engineer",
+      "company": "Coforge",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 77,
+      "matchedSkills": [
+        "playwright",
+        "javascript",
+        "typescript",
+        "test scenarios"
+      ],
+      "applyLink": "https://in.jooble.org/rjdp/8408912278114308134",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Automation Test",
+      "company": "Mouri Tech",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 77,
+      "matchedSkills": [
+        "playwright",
+        "javascript",
+        "typescript",
+        "api testing"
+      ],
+      "applyLink": "https://www.mployee.me/jobs/view/qa-automation-test-in-hyderabad-at-mouri-tech--jid--11122602628737398/s1",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
       "title": "Manual Tester  Fresher (QA Engineer) (Hyderabad)",
       "company": "Important Company of the Sector",
       "location": "Hyderabad, Telangana",
@@ -255,85 +299,6 @@
         "api testing"
       ],
       "applyLink": "https://in.jobrapido.com/jobpreview/5279519778665398272",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Specialist, Infrastructure Engineering - Playwright automation",
-      "company": "MSD",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 74,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "javascript"
-      ],
-      "applyLink": "https://jobs.msd.com/gb/en/job/R428968/Specialist-Infrastructure-Engineering-Playwright-automation",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Specialist, Infrastructure Engineering - Playwright automation (Hyderabad)",
-      "company": "Msd",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 74,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "javascript"
-      ],
-      "applyLink": "https://in.jobrapido.com/jobpreview/8447132513939226624",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Trainer -Selenium & Playwright Automation",
-      "company": "Nareshit",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 74,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "api testing"
-      ],
-      "applyLink": "https://www.jobleads.com/in/job/trainer-selenium-playwright-automation--hyderabad--edeceaf916d43cd2d8c7e84ba52d9d66a",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Mid-Level QA Engineer",
-      "company": "Insight Global",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 71,
-      "matchedSkills": [
-        "playwright",
-        "test case"
-      ],
-      "applyLink": "https://bebee.com/in/jobs/mid-level-qa-engineer-insight-global-hyderabad--techmap_in_E16C7563A1B84691888FBF0DDF82F5EF",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -353,6 +318,42 @@
         "test case"
       ],
       "applyLink": "https://www.shine.com/jobs/qa-engineer-software-testing-manual-testing/sv-professional-corporate-services-private-limited/20216200",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Senior Test Engineer LabVIEW",
+      "company": "Kidde-Fenwal",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 68,
+      "matchedSkills": [
+        "functional testing"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/senior-test-engineer-labview--hyderabad--ea3f0ca1e86da7d0b0d7be8420f667ca2",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Hiring | AI QA Automation Engineer | Playwright | Agentic AI | 4+ Yrs",
+      "company": "Coforge Limited",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 68,
+      "matchedSkills": [
+        "playwright"
+      ],
+      "applyLink": "https://www.jobleads.com/in/job/hiring-ai-qa-automation-engineer-playwright-agentic-ai-4-yrs--hyderabad--edbf36bc625afcc0301c9d7b08756e713",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
