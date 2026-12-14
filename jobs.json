@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-13T18:06:55.085Z",
-  "totalJobsFetched": 45,
-  "matchingJobs": 12,
+  "generatedAt": "2026-12-14T19:45:34.407Z",
+  "totalJobsFetched": 31,
+  "matchingJobs": 9,
   "jobs": [
     {
-      "title": "Digital Software Engineer- QA Automation",
-      "company": "Buckman",
+      "title": "Senior Automation QA Engineer",
+      "company": "Ciklum India",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 77,
+      "matchScore": 74,
       "matchedSkills": [
-        "playwright",
-        "javascript",
-        "typescript",
+        "regression testing",
+        "test case",
         "api testing"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/digital-software-engineer-qa-automation-at-buckman-4467508599",
+      "applyLink": "https://in.linkedin.com/jobs/view/senior-automation-qa-engineer-at-ciklum-india-4448885800",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -25,14 +24,15 @@
       ]
     },
     {
-      "title": "Senior QA Automation Engineer - Java, Rest Assured, Playwright",
-      "company": "Hiring Squad",
+      "title": "QA Engineer - SFCC [T500-31285]",
+      "company": "ANSR Inc.",
       "location": "Bengaluru, Karnataka",
-      "matchScore": 68,
+      "matchScore": 71,
       "matchedSkills": [
-        "playwright"
+        "playwright",
+        "typescript"
       ],
-      "applyLink": "https://www.shine.com/jobs/senior-qa-automation-engineer-java-rest-assured-playwright/hiring-squad/20234129",
+      "applyLink": "https://www.jobleads.com/in/job/qa-engineer-sfcc-t500-31285--bengaluru--e2131c1646631839e2deb9a015e6bfe88",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -61,39 +61,15 @@
       ]
     },
     {
-      "title": "QA Automation Test",
-      "company": "Mouri Tech",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 77,
+      "title": "Senior QA Automation Engineer - Java, Rest Assured, Playwright",
+      "company": "Hiring Squad",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 68,
       "matchedSkills": [
-        "playwright",
-        "javascript",
-        "typescript",
-        "api testing"
+        "playwright"
       ],
-      "applyLink": "https://www.mployee.me/jobs/view/qa-automation-test-in-hyderabad-at-mouri-tech--jid--11122602628737398/s1",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "QA Automation Test",
-      "company": "Mouri Tech",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 77,
-      "matchedSkills": [
-        "playwright",
-        "javascript",
-        "typescript",
-        "api testing"
-      ],
-      "applyLink": "https://www.mployee.me/jobs/view/qa-automation-test-in-hyderabad-at-mouri-tech--jid--11122602628737398/s1",
-      "cityPriority": 2,
+      "applyLink": "https://www.shine.com/jobs/senior-qa-automation-engineer-java-rest-assured-playwright/hiring-squad/20234129",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
@@ -124,17 +100,17 @@
       ]
     },
     {
-      "title": "QA Automation Test",
-      "company": "Mouri Tech",
+      "title": "Senior QA Automation Engineer (Python & Playwright)",
+      "company": "Agivant Technologies",
       "location": "Hyderabad, Telangana",
       "matchScore": 77,
       "matchedSkills": [
+        "regression testing",
         "playwright",
-        "javascript",
-        "typescript",
+        "test case",
         "api testing"
       ],
-      "applyLink": "https://www.mployee.me/jobs/view/qa-automation-test-in-hyderabad-at-mouri-tech--jid--11122602628737398/s1",
+      "applyLink": "https://bebee.com/in/jobs/senior-qa-automation-engineer-python-playwright-agivant-technologies-hyderabad--t7xk-1035715540",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -145,16 +121,17 @@
       ]
     },
     {
-      "title": "Manual Tester  Fresher (QA Engineer) (Hyderabad)",
-      "company": "Important Company of the Sector",
+      "title": "Job Title: QA Automation Engineer (Playwright & AI-Assisted Testing) – Offshore - 01 Position",
+      "company": "Hcl India",
       "location": "Hyderabad, Telangana",
-      "matchScore": 74,
+      "matchScore": 77,
       "matchedSkills": [
-        "test case",
+        "playwright",
         "test scenarios",
+        "defect management",
         "api testing"
       ],
-      "applyLink": "https://in.jobrapido.com/jobpreview/5279519778665398272",
+      "applyLink": "https://bebee.com/in/jobs/job-title-qa-automation-engineer-playwright-ai-assisted-testing-offshore-01-position-hcl-india-hyder--ss-in-9fsb91",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -185,52 +162,16 @@
       ]
     },
     {
-      "title": "Manual Tester  Fresher (QA Engineer) (Hyderabad)",
-      "company": "Important Company of the Sector",
+      "title": "Software Quality Assurance Engineer - Test Automation",
+      "company": "Experian Services India Pvt Ltd",
       "location": "Hyderabad, Telangana",
       "matchScore": 74,
       "matchedSkills": [
+        "playwright",
         "test case",
-        "test scenarios",
         "api testing"
       ],
-      "applyLink": "https://in.jobrapido.com/jobpreview/5279519778665398272",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior Test Engineer LabVIEW",
-      "company": "Kidde-Fenwal",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 68,
-      "matchedSkills": [
-        "functional testing"
-      ],
-      "applyLink": "https://www.jobleads.com/in/job/senior-test-engineer-labview--hyderabad--ea3f0ca1e86da7d0b0d7be8420f667ca2",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Hiring | AI QA Automation Engineer | Playwright | Agentic AI | 4+ Yrs",
-      "company": "Coforge Limited",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 68,
-      "matchedSkills": [
-        "playwright"
-      ],
-      "applyLink": "https://www.jobleads.com/in/job/hiring-ai-qa-automation-engineer-playwright-agentic-ai-4-yrs--hyderabad--edbf36bc625afcc0301c9d7b08756e713",
+      "applyLink": "https://apna.co/job/hyderabad/software-development-engineer-for-test-1979752046",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
