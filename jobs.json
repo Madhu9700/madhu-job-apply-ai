@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-14T19:45:34.407Z",
-  "totalJobsFetched": 31,
-  "matchingJobs": 9,
+  "generatedAt": "2026-12-15T23:31:02.103Z",
+  "totalJobsFetched": 34,
+  "matchingJobs": 8,
   "jobs": [
     {
-      "title": "Senior Automation QA Engineer",
-      "company": "Ciklum India",
+      "title": "WLAN QA Engineer (Wi-Fi Testing, IEEE 802.11 Protocols & Networking) | VVDN Technologies | Chennai",
+      "company": "VVDN Technologies",
       "location": "Chennai, Tamil Nadu",
-      "matchScore": 74,
+      "matchScore": 71,
       "matchedSkills": [
-        "regression testing",
-        "test case",
-        "api testing"
+        "manual testing",
+        "test case"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/senior-automation-qa-engineer-at-ciklum-india-4448885800",
+      "applyLink": "https://www.jobleads.com/in/job/wlan-qa-engineer-wi-fi-testing-ieee-802-11-protocols-networking-vvdn-technologies-chennai--chennai--e9d1a78203e1676fe711e2c23b4f0498a",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -43,74 +42,18 @@
       ]
     },
     {
-      "title": "Senior QA Automation Engineer - Java, Rest Assured, Playwright",
-      "company": "Hiring Squad",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 68,
-      "matchedSkills": [
-        "playwright"
-      ],
-      "applyLink": "https://www.shine.com/jobs/senior-qa-automation-engineer-java-rest-assured-playwright/hiring-squad/20234129",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior QA Automation Engineer - Java, Rest Assured, Playwright",
-      "company": "Hiring Squad",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 68,
-      "matchedSkills": [
-        "playwright"
-      ],
-      "applyLink": "https://www.shine.com/jobs/senior-qa-automation-engineer-java-rest-assured-playwright/hiring-squad/20234129",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Sr Hardware Test Engineer",
-      "company": "Coforge",
+      "title": "Quality Assurance Engineer (Manual and Automation Testing)",
+      "company": "zensar Technologies Ltd",
       "location": "Hyderabad, Telangana",
-      "matchScore": 77,
+      "matchScore": 80,
       "matchedSkills": [
+        "manual testing",
         "playwright",
-        "javascript",
         "typescript",
-        "test scenarios"
-      ],
-      "applyLink": "https://in.jooble.org/rjdp/8408912278114308134",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior QA Automation Engineer (Python & Playwright)",
-      "company": "Agivant Technologies",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 77,
-      "matchedSkills": [
-        "regression testing",
-        "playwright",
         "test case",
         "api testing"
       ],
-      "applyLink": "https://bebee.com/in/jobs/senior-qa-automation-engineer-python-playwright-agivant-technologies-hyderabad--t7xk-1035715540",
+      "applyLink": "https://apna.co/job/hyderabad/automation-playwright-1414744246",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -172,6 +115,43 @@
         "api testing"
       ],
       "applyLink": "https://apna.co/job/hyderabad/software-development-engineer-for-test-1979752046",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Walk-in || Functional Test Engineer",
+      "company": "Planit Testing India",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 71,
+      "matchedSkills": [
+        "functional testing",
+        "api testing"
+      ],
+      "applyLink": "https://mypivot.work/job/walk-in-functional-test-engineer-at-planit-testing-india-hyderabad-6b1fa6febb4a925df12cb9ee",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Full time remote QA Engineer",
+      "company": "ProArch",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 68,
+      "matchedSkills": [
+        "regression testing"
+      ],
+      "applyLink": "https://in.jooble.org/rjdp/4674132928576930098",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
