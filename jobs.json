@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-15T23:31:02.103Z",
-  "totalJobsFetched": 34,
-  "matchingJobs": 8,
+  "generatedAt": "2026-12-16T14:39:36.523Z",
+  "totalJobsFetched": 42,
+  "matchingJobs": 10,
   "jobs": [
+    {
+      "title": "QA Automation and manual Testing",
+      "company": "SNAB Solutions Hiring For IT Developer",
+      "location": "Chennai, Tamil Nadu  (+1 other)",
+      "matchScore": 80,
+      "matchedSkills": [
+        "manual testing",
+        "playwright",
+        "javascript",
+        "bug tracking",
+        "api testing"
+      ],
+      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
     {
       "title": "WLAN QA Engineer (Wi-Fi Testing, IEEE 802.11 Protocols & Networking) | VVDN Technologies | Chennai",
       "company": "VVDN Technologies",
@@ -23,15 +45,35 @@
       ]
     },
     {
-      "title": "QA Engineer - SFCC [T500-31285]",
-      "company": "ANSR Inc.",
+      "title": "Quality Assurance Engineer - Injection, CMM, Painting Process",
+      "company": "Super One Infotech Pvt. Ltd.",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 65,
+      "matchedSkills": [],
+      "applyLink": "https://www.shine.com/jobs/quality-assurance-engineer-injection-cmm-painting-process/super-one-infotech-pvt-ltd/20254368",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Advanced QA Engineer (Automation Testing SDET)",
+      "company": "Zebra Technologies",
       "location": "Bengaluru, Karnataka",
-      "matchScore": 71,
+      "matchScore": 83,
       "matchedSkills": [
         "playwright",
-        "typescript"
+        "javascript",
+        "typescript",
+        "test case",
+        "test scenarios",
+        "api testing"
       ],
-      "applyLink": "https://www.jobleads.com/in/job/qa-engineer-sfcc-t500-31285--bengaluru--e2131c1646631839e2deb9a015e6bfe88",
+      "applyLink": "https://in.linkedin.com/jobs/view/advanced-qa-engineer-automation-testing-sdet-at-zebra-technologies-4501153282",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -42,19 +84,17 @@
       ]
     },
     {
-      "title": "Quality Assurance Engineer (Manual and Automation Testing)",
-      "company": "zensar Technologies Ltd",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 80,
+      "title": "We re Hiring | Manual Test Engineers (Bengaluru)",
+      "company": "QuantumCommit",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 74,
       "matchedSkills": [
         "manual testing",
-        "playwright",
-        "typescript",
         "test case",
-        "api testing"
+        "test scenarios"
       ],
-      "applyLink": "https://apna.co/job/hyderabad/automation-playwright-1414744246",
-      "cityPriority": 2,
+      "applyLink": "https://www.kitjob.in/job/361050193/we-re-hiring-manual-test-engineers-bengaluru",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
@@ -64,57 +104,18 @@
       ]
     },
     {
-      "title": "Job Title: QA Automation Engineer (Playwright & AI-Assisted Testing) – Offshore - 01 Position",
-      "company": "Hcl India",
+      "title": "SFDC-(Salesforce , Functional Testing)-Hyderabad",
+      "company": "Coforge Limited",
       "location": "Hyderabad, Telangana",
-      "matchScore": 77,
+      "matchScore": 80,
       "matchedSkills": [
-        "playwright",
+        "functional testing",
+        "test case",
         "test scenarios",
         "defect management",
         "api testing"
       ],
-      "applyLink": "https://bebee.com/in/jobs/job-title-qa-automation-engineer-playwright-ai-assisted-testing-offshore-01-position-hcl-india-hyder--ss-in-9fsb91",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Software Quality Assurance Engineer - Test Automation",
-      "company": "Experian Services India Pvt Ltd",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 74,
-      "matchedSkills": [
-        "playwright",
-        "test case",
-        "api testing"
-      ],
-      "applyLink": "https://apna.co/job/hyderabad/software-development-engineer-for-test-1979752046",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Software Quality Assurance Engineer - Test Automation",
-      "company": "Experian Services India Pvt Ltd",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 74,
-      "matchedSkills": [
-        "playwright",
-        "test case",
-        "api testing"
-      ],
-      "applyLink": "https://apna.co/job/hyderabad/software-development-engineer-for-test-1979752046",
+      "applyLink": "https://www.jobleads.com/in/job/sfdc-salesforce-functional-testing-hyderabad--hyderabad--e579ff0cc669b82551fd911d2792b70b2",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -152,6 +153,42 @@
         "regression testing"
       ],
       "applyLink": "https://in.jooble.org/rjdp/4674132928576930098",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Engineer, Senior ( Automation : Selenium / Java / Playwright / API )",
+      "company": "Infor",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 68,
+      "matchedSkills": [
+        "playwright"
+      ],
+      "applyLink": "https://in.linkedin.com/jobs/view/qa-engineer-senior-automation-selenium-java-playwright-api-at-infor-4501122579",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Engineer, Associate ( Automation : Selenium / Java / Playwright / API )",
+      "company": "Infor",
+      "location": "Hyderabad, Telangana",
+      "matchScore": 68,
+      "matchedSkills": [
+        "playwright"
+      ],
+      "applyLink": "https://www.simplyhired.co.in/job/MS1h7ypB30jxbsJs1bb-j6qCiRp9Bjf1gLpMt1_5q96q2QBnhjehwQ",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
