@@ -1,40 +1,18 @@
 {
-  "generatedAt": "2026-12-16T14:39:36.523Z",
-  "totalJobsFetched": 42,
-  "matchingJobs": 10,
+  "generatedAt": "2026-12-17T10:13:29.586Z",
+  "totalJobsFetched": 46,
+  "matchingJobs": 15,
   "jobs": [
     {
-      "title": "QA Automation and manual Testing",
-      "company": "SNAB Solutions Hiring For IT Developer",
-      "location": "Chennai, Tamil Nadu  (+1 other)",
-      "matchScore": 80,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "javascript",
-        "bug tracking",
-        "api testing"
-      ],
-      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
-      "cityPriority": 0,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "WLAN QA Engineer (Wi-Fi Testing, IEEE 802.11 Protocols & Networking) | VVDN Technologies | Chennai",
-      "company": "VVDN Technologies",
+      "title": "Senior Test Engineer - Payments and Banking Domain",
+      "company": "EY",
       "location": "Chennai, Tamil Nadu",
       "matchScore": 71,
       "matchedSkills": [
-        "manual testing",
-        "test case"
+        "functional testing",
+        "defect management"
       ],
-      "applyLink": "https://www.jobleads.com/in/job/wlan-qa-engineer-wi-fi-testing-ieee-802-11-protocols-networking-vvdn-technologies-chennai--chennai--e9d1a78203e1676fe711e2c23b4f0498a",
+      "applyLink": "https://www.jobleads.com/in/job/senior-test-engineer-payments-and-banking-domain--chennai--e0111c04cb02b292bc632dd1b1b79c1e1",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -45,12 +23,30 @@
       ]
     },
     {
-      "title": "Quality Assurance Engineer - Injection, CMM, Painting Process",
-      "company": "Super One Infotech Pvt. Ltd.",
+      "title": "Senior Professional, Automation & Manual Test Engineer",
+      "company": "Danfoss",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 68,
+      "matchedSkills": [
+        "api testing"
+      ],
+      "applyLink": "https://bebee.com/in/jobs/senior-professional-automation-manual-test-engineer-danfoss-chennai--fj-2520133632",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Engineer Assembly Process Verification",
+      "company": "GS Infotech",
       "location": "Chennai, Tamil Nadu",
       "matchScore": 65,
       "matchedSkills": [],
-      "applyLink": "https://www.shine.com/jobs/quality-assurance-engineer-injection-cmm-painting-process/super-one-infotech-pvt-ltd/20254368",
+      "applyLink": "https://www.shine.com/jobs/qa-engineer-assembly-process-verification/gs-infotech/20285245",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -61,19 +57,59 @@
       ]
     },
     {
-      "title": "Advanced QA Engineer (Automation Testing SDET)",
-      "company": "Zebra Technologies",
+      "title": "Job Description – QA Engineer (Manual Testing – ERP & Mobile Applications)",
+      "company": "MYTYLES.COM",
       "location": "Bengaluru, Karnataka",
       "matchScore": 83,
       "matchedSkills": [
-        "playwright",
-        "javascript",
-        "typescript",
+        "manual testing",
+        "regression testing",
         "test case",
         "test scenarios",
+        "defect management",
         "api testing"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/advanced-qa-engineer-automation-testing-sdet-at-zebra-technologies-4501153282",
+      "applyLink": "https://bebee.com/in/jobs/job-description-qa-engineer-manual-testing-erp-mobile-applications-mytylescom-bengaluru--fj-2518965908",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Senior Functional Tester - Functional Testing",
+      "company": "Alphacom Systems and Solutions Pvt Ltd",
+      "location": "Bengaluru, Karnataka   (+3 others)",
+      "matchScore": 74,
+      "matchedSkills": [
+        "functional testing",
+        "regression testing",
+        "test case"
+      ],
+      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing/alphacom-systems-and-solutions-pvt-ltd/20256661",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Senior Functional Tester - Functional Testing",
+      "company": "Alphacom Systems and Solutions Pvt Ltd",
+      "location": "Bengaluru, Karnataka   (+3 others)",
+      "matchScore": 74,
+      "matchedSkills": [
+        "functional testing",
+        "regression testing",
+        "test case"
+      ],
+      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing/alphacom-systems-and-solutions-pvt-ltd/20256661",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -104,18 +140,73 @@
       ]
     },
     {
-      "title": "SFDC-(Salesforce , Functional Testing)-Hyderabad",
-      "company": "Coforge Limited",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 80,
+      "title": "We re Hiring | Automation Test Engineers (Bengaluru)",
+      "company": "QuantumCommit",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 71,
       "matchedSkills": [
-        "functional testing",
-        "test case",
-        "test scenarios",
-        "defect management",
+        "playwright",
         "api testing"
       ],
-      "applyLink": "https://www.jobleads.com/in/job/sfdc-salesforce-functional-testing-hyderabad--hyderabad--e579ff0cc669b82551fd911d2792b70b2",
+      "applyLink": "https://www.shine.com/jobs/we-re-hiring-automation-test-engineers-bengaluru/quantumcommit/20282406",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "IN_Senior Associate_ETL Test Engineer_GCC_ Advisory_Bangalore",
+      "company": "PwC India",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 71,
+      "matchedSkills": [
+        "test case",
+        "defect management"
+      ],
+      "applyLink": "https://in.linkedin.com/jobs/view/in-senior-associate-etl-test-engineer-gcc-advisory-bangalore-at-pwc-india-4503089438",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Engineer - Automation Testing",
+      "company": "Quest Global",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 68,
+      "matchedSkills": [
+        "test case"
+      ],
+      "applyLink": "https://in.linkedin.com/jobs/view/qa-engineer-automation-testing-at-quest-global-4501271060",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Senior Functional Tester - Functional Testing, Regression, Manual Testing",
+      "company": "Conviction",
+      "location": "Hyderabad, Telangana   (+2 others)",
+      "matchScore": 77,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "test case"
+      ],
+      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing-regression-manual-testing/conviction/20264957?jobtype=rs&position_in_results=4",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -126,15 +217,38 @@
       ]
     },
     {
-      "title": "Walk-in || Functional Test Engineer",
-      "company": "Planit Testing India",
+      "title": "Quality Engineer- Functional Testing (Hyderabad)",
+      "company": "Infinite",
       "location": "Hyderabad, Telangana",
-      "matchScore": 71,
+      "matchScore": 77,
       "matchedSkills": [
         "functional testing",
-        "api testing"
+        "test case",
+        "test scenarios",
+        "defect management"
       ],
-      "applyLink": "https://mypivot.work/job/walk-in-functional-test-engineer-at-planit-testing-india-hyderabad-6b1fa6febb4a925df12cb9ee",
+      "applyLink": "https://in.jobrapido.com/jobpreview/3219467508599750656",
+      "cityPriority": 2,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Senior Functional Tester - Functional Testing, Regression, Manual Testing",
+      "company": "Conviction",
+      "location": "Hyderabad, Telangana   (+2 others)",
+      "matchScore": 77,
+      "matchedSkills": [
+        "manual testing",
+        "functional testing",
+        "regression testing",
+        "test case"
+      ],
+      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing-regression-manual-testing/conviction/20264957?jobtype=rs&position_in_results=4",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -152,7 +266,7 @@
       "matchedSkills": [
         "regression testing"
       ],
-      "applyLink": "https://in.jooble.org/rjdp/4674132928576930098",
+      "applyLink": "https://www.shine.com/jobs/full-time-remote-qa-engineer/proarch/20282979",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
@@ -171,24 +285,6 @@
         "playwright"
       ],
       "applyLink": "https://in.linkedin.com/jobs/view/qa-engineer-senior-automation-selenium-java-playwright-api-at-infor-4501122579",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "QA Engineer, Associate ( Automation : Selenium / Java / Playwright / API )",
-      "company": "Infor",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 68,
-      "matchedSkills": [
-        "playwright"
-      ],
-      "applyLink": "https://www.simplyhired.co.in/job/MS1h7ypB30jxbsJs1bb-j6qCiRp9Bjf1gLpMt1_5q96q2QBnhjehwQ",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
