@@ -1,18 +1,87 @@
 {
-  "generatedAt": "2026-12-17T10:13:29.586Z",
-  "totalJobsFetched": 46,
-  "matchingJobs": 15,
+  "generatedAt": "2026-12-18T09:54:53.511Z",
+  "totalJobsFetched": 60,
+  "matchingJobs": 12,
   "jobs": [
     {
-      "title": "Senior Test Engineer - Payments and Banking Domain",
-      "company": "EY",
-      "location": "Chennai, Tamil Nadu",
-      "matchScore": 71,
+      "title": "QA Automation and manual Testing",
+      "company": "SNAB Solutions Hiring For IT Developer",
+      "location": "Chennai, Tamil Nadu  (+1 other)",
+      "matchScore": 80,
       "matchedSkills": [
-        "functional testing",
-        "defect management"
+        "manual testing",
+        "playwright",
+        "javascript",
+        "bug tracking",
+        "api testing"
       ],
-      "applyLink": "https://www.jobleads.com/in/job/senior-test-engineer-payments-and-banking-domain--chennai--e0111c04cb02b292bc632dd1b1b79c1e1",
+      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Automation and manual Testing",
+      "company": "SNAB Solutions Hiring For IT Developer",
+      "location": "Chennai, Tamil Nadu  (+1 other)",
+      "matchScore": 80,
+      "matchedSkills": [
+        "manual testing",
+        "playwright",
+        "javascript",
+        "bug tracking",
+        "api testing"
+      ],
+      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Automation and manual Testing",
+      "company": "SNAB Solutions Hiring For IT Developer",
+      "location": "Chennai, Tamil Nadu  (+1 other)",
+      "matchScore": 80,
+      "matchedSkills": [
+        "manual testing",
+        "playwright",
+        "javascript",
+        "bug tracking",
+        "api testing"
+      ],
+      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "QA Automation and manual Testing",
+      "company": "SNAB Solutions Hiring For IT Developer",
+      "location": "Chennai, Tamil Nadu  (+1 other)",
+      "matchScore": 80,
+      "matchedSkills": [
+        "manual testing",
+        "playwright",
+        "javascript",
+        "bug tracking",
+        "api testing"
+      ],
+      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -30,7 +99,25 @@
       "matchedSkills": [
         "api testing"
       ],
-      "applyLink": "https://bebee.com/in/jobs/senior-professional-automation-manual-test-engineer-danfoss-chennai--fj-2520133632",
+      "applyLink": "https://in.jooble.org/jdp/-114258382249262257",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Senior Professional, Automation & Manual Test Engineer",
+      "company": "Danfoss",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 68,
+      "matchedSkills": [
+        "api testing"
+      ],
+      "applyLink": "https://in.jooble.org/jdp/-114258382249262257",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -57,79 +144,32 @@
       ]
     },
     {
-      "title": "Job Description – QA Engineer (Manual Testing – ERP & Mobile Applications)",
-      "company": "MYTYLES.COM",
+      "title": "Quality Assurance Engineer - Injection, CMM, Painting Process",
+      "company": "Super One Infotech Pvt. Ltd.",
+      "location": "Chennai, Tamil Nadu",
+      "matchScore": 65,
+      "matchedSkills": [],
+      "applyLink": "https://www.shine.com/jobs/quality-assurance-engineer-injection-cmm-painting-process/super-one-infotech-pvt-ltd/20254368",
+      "cityPriority": 0,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Tester III - Software Testing (SDET - Python, Playwright Automation)",
+      "company": "UST",
       "location": "Bengaluru, Karnataka",
-      "matchScore": 83,
+      "matchScore": 74,
       "matchedSkills": [
-        "manual testing",
-        "regression testing",
-        "test case",
-        "test scenarios",
-        "defect management",
+        "functional testing",
+        "playwright",
         "api testing"
       ],
-      "applyLink": "https://bebee.com/in/jobs/job-description-qa-engineer-manual-testing-erp-mobile-applications-mytylescom-bengaluru--fj-2518965908",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior Functional Tester - Functional Testing",
-      "company": "Alphacom Systems and Solutions Pvt Ltd",
-      "location": "Bengaluru, Karnataka   (+3 others)",
-      "matchScore": 74,
-      "matchedSkills": [
-        "functional testing",
-        "regression testing",
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing/alphacom-systems-and-solutions-pvt-ltd/20256661",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior Functional Tester - Functional Testing",
-      "company": "Alphacom Systems and Solutions Pvt Ltd",
-      "location": "Bengaluru, Karnataka   (+3 others)",
-      "matchScore": 74,
-      "matchedSkills": [
-        "functional testing",
-        "regression testing",
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing/alphacom-systems-and-solutions-pvt-ltd/20256661",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "We re Hiring | Manual Test Engineers (Bengaluru)",
-      "company": "QuantumCommit",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 74,
-      "matchedSkills": [
-        "manual testing",
-        "test case",
-        "test scenarios"
-      ],
-      "applyLink": "https://www.kitjob.in/job/361050193/we-re-hiring-manual-test-engineers-bengaluru",
+      "applyLink": "https://in.linkedin.com/jobs/view/tester-iii-software-testing-sdet-python-playwright-automation-at-ust-4476633949",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -178,113 +218,17 @@
       ]
     },
     {
-      "title": "QA Engineer - Automation Testing",
-      "company": "Quest Global",
-      "location": "Bengaluru, Karnataka",
-      "matchScore": 68,
-      "matchedSkills": [
-        "test case"
-      ],
-      "applyLink": "https://in.linkedin.com/jobs/view/qa-engineer-automation-testing-at-quest-global-4501271060",
-      "cityPriority": 1,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior Functional Tester - Functional Testing, Regression, Manual Testing",
-      "company": "Conviction",
-      "location": "Hyderabad, Telangana   (+2 others)",
-      "matchScore": 77,
-      "matchedSkills": [
-        "manual testing",
-        "functional testing",
-        "regression testing",
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing-regression-manual-testing/conviction/20264957?jobtype=rs&position_in_results=4",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Quality Engineer- Functional Testing (Hyderabad)",
-      "company": "Infinite",
+      "title": "CSV & Software QA Engineer",
+      "company": "Mushroom",
       "location": "Hyderabad, Telangana",
       "matchScore": 77,
       "matchedSkills": [
-        "functional testing",
+        "regression testing",
+        "playwright",
         "test case",
-        "test scenarios",
-        "defect management"
+        "api testing"
       ],
-      "applyLink": "https://in.jobrapido.com/jobpreview/3219467508599750656",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior Functional Tester - Functional Testing, Regression, Manual Testing",
-      "company": "Conviction",
-      "location": "Hyderabad, Telangana   (+2 others)",
-      "matchScore": 77,
-      "matchedSkills": [
-        "manual testing",
-        "functional testing",
-        "regression testing",
-        "test case"
-      ],
-      "applyLink": "https://www.shine.com/jobs/senior-functional-tester-functional-testing-regression-manual-testing/conviction/20264957?jobtype=rs&position_in_results=4",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Full time remote QA Engineer",
-      "company": "ProArch",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 68,
-      "matchedSkills": [
-        "regression testing"
-      ],
-      "applyLink": "https://www.shine.com/jobs/full-time-remote-qa-engineer/proarch/20282979",
-      "cityPriority": 2,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "QA Engineer, Senior ( Automation : Selenium / Java / Playwright / API )",
-      "company": "Infor",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 68,
-      "matchedSkills": [
-        "playwright"
-      ],
-      "applyLink": "https://in.linkedin.com/jobs/view/qa-engineer-senior-automation-selenium-java-playwright-api-at-infor-4501122579",
+      "applyLink": "https://www.shine.com/jobs/csv-software-qa-engineer/mushroom/20282951?jobtype=cr&position_in_results=4",
       "cityPriority": 2,
       "roleMatch": true,
       "locationMatch": true,
