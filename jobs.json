@@ -1,105 +1,17 @@
 {
-  "generatedAt": "2026-12-18T09:54:53.511Z",
-  "totalJobsFetched": 60,
-  "matchingJobs": 12,
+  "generatedAt": "2026-12-19T09:30:20.184Z",
+  "totalJobsFetched": 39,
+  "matchingJobs": 11,
   "jobs": [
     {
-      "title": "QA Automation and manual Testing",
-      "company": "SNAB Solutions Hiring For IT Developer",
+      "title": "Senior QA Engineer - Pega Testing, Selenium, Playwright",
+      "company": "Integrated Personnel Services Limited",
       "location": "Chennai, Tamil Nadu  (+1 other)",
-      "matchScore": 80,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "javascript",
-        "bug tracking",
-        "api testing"
-      ],
-      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
-      "cityPriority": 0,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "QA Automation and manual Testing",
-      "company": "SNAB Solutions Hiring For IT Developer",
-      "location": "Chennai, Tamil Nadu  (+1 other)",
-      "matchScore": 80,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "javascript",
-        "bug tracking",
-        "api testing"
-      ],
-      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
-      "cityPriority": 0,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "QA Automation and manual Testing",
-      "company": "SNAB Solutions Hiring For IT Developer",
-      "location": "Chennai, Tamil Nadu  (+1 other)",
-      "matchScore": 80,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "javascript",
-        "bug tracking",
-        "api testing"
-      ],
-      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
-      "cityPriority": 0,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "QA Automation and manual Testing",
-      "company": "SNAB Solutions Hiring For IT Developer",
-      "location": "Chennai, Tamil Nadu  (+1 other)",
-      "matchScore": 80,
-      "matchedSkills": [
-        "manual testing",
-        "playwright",
-        "javascript",
-        "bug tracking",
-        "api testing"
-      ],
-      "applyLink": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
-      "cityPriority": 0,
-      "roleMatch": true,
-      "locationMatch": true,
-      "experienceMatch": true,
-      "qualifies": true,
-      "reasons": [
-        "Meets current matching criteria"
-      ]
-    },
-    {
-      "title": "Senior Professional, Automation & Manual Test Engineer",
-      "company": "Danfoss",
-      "location": "Chennai, Tamil Nadu",
       "matchScore": 68,
       "matchedSkills": [
-        "api testing"
+        "playwright"
       ],
-      "applyLink": "https://in.jooble.org/jdp/-114258382249262257",
+      "applyLink": "https://www.shine.com/jobs/senior-qa-engineer-pega-testing-selenium-playwright/integrated-personnel-services-limited/20293831",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -110,14 +22,14 @@
       ]
     },
     {
-      "title": "Senior Professional, Automation & Manual Test Engineer",
-      "company": "Danfoss",
-      "location": "Chennai, Tamil Nadu",
+      "title": "Senior QA Engineer - Pega Testing, Selenium, Playwright",
+      "company": "Integrated Personnel Services Limited",
+      "location": "Chennai, Tamil Nadu  (+1 other)",
       "matchScore": 68,
       "matchedSkills": [
-        "api testing"
+        "playwright"
       ],
-      "applyLink": "https://in.jooble.org/jdp/-114258382249262257",
+      "applyLink": "https://www.shine.com/jobs/senior-qa-engineer-pega-testing-selenium-playwright/integrated-personnel-services-limited/20293831",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -144,12 +56,12 @@
       ]
     },
     {
-      "title": "Quality Assurance Engineer - Injection, CMM, Painting Process",
-      "company": "Super One Infotech Pvt. Ltd.",
+      "title": "Quality Assurance Engineer, Echo Performance Team",
+      "company": "ADCI - Tamil Nadu",
       "location": "Chennai, Tamil Nadu",
       "matchScore": 65,
       "matchedSkills": [],
-      "applyLink": "https://www.shine.com/jobs/quality-assurance-engineer-injection-cmm-painting-process/super-one-infotech-pvt-ltd/20254368",
+      "applyLink": "https://www.amazon.jobs/en-gb/jobs/10632566/quality-assurance-engineer-echo-performance-team",
       "cityPriority": 0,
       "roleMatch": true,
       "locationMatch": true,
@@ -160,16 +72,17 @@
       ]
     },
     {
-      "title": "Tester III - Software Testing (SDET - Python, Playwright Automation)",
-      "company": "UST",
+      "title": "QA Automation and Sr. Automation Engineers (Onsite) Hebbal",
+      "company": "Netsmart Healthcare Solutions India Private Limited",
       "location": "Bengaluru, Karnataka",
-      "matchScore": 74,
+      "matchScore": 77,
       "matchedSkills": [
-        "functional testing",
         "playwright",
+        "javascript",
+        "test case",
         "api testing"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/tester-iii-software-testing-sdet-python-playwright-automation-at-ust-4476633949",
+      "applyLink": "https://ntst.wd1.myworkdayjobs.com/en-US/Careers/job/QA-Automation-and-Sr-Automation-Engineers--Onsite--Hebbal_R014619",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -199,15 +112,15 @@
       ]
     },
     {
-      "title": "IN_Senior Associate_ETL Test Engineer_GCC_ Advisory_Bangalore",
-      "company": "PwC India",
+      "title": "Functional Testing, API testing, SQL",
+      "company": "Trigent Software Private Limited",
       "location": "Bengaluru, Karnataka",
       "matchScore": 71,
       "matchedSkills": [
-        "test case",
-        "defect management"
+        "functional testing",
+        "api testing"
       ],
-      "applyLink": "https://in.linkedin.com/jobs/view/in-senior-associate-etl-test-engineer-gcc-advisory-bangalore-at-pwc-india-4503089438",
+      "applyLink": "https://bengaluru.in.expertini.com/job/functional-testing-api-testing-sql-bengaluru-trigent-software-private-limited-650405019035898897/",
       "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
@@ -218,18 +131,67 @@
       ]
     },
     {
-      "title": "CSV & Software QA Engineer",
-      "company": "Mushroom",
-      "location": "Hyderabad, Telangana",
-      "matchScore": 77,
+      "title": "We re Hiring | Automation Test Engineers (Bengaluru)",
+      "company": "QuantumCommit",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 71,
       "matchedSkills": [
-        "regression testing",
         "playwright",
-        "test case",
         "api testing"
       ],
-      "applyLink": "https://www.shine.com/jobs/csv-software-qa-engineer/mushroom/20282951?jobtype=cr&position_in_results=4",
-      "cityPriority": 2,
+      "applyLink": "https://www.shine.com/jobs/we-re-hiring-automation-test-engineers-bengaluru/quantumcommit/20282406",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Functional Testing, API testing, SQL",
+      "company": "Trigent Software Private Limited",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 71,
+      "matchedSkills": [
+        "functional testing",
+        "api testing"
+      ],
+      "applyLink": "https://bengaluru.in.expertini.com/job/functional-testing-api-testing-sql-bengaluru-trigent-software-private-limited-650405019035898897/",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Associate QA Engineer, Software",
+      "company": "Light & Wonder",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 65,
+      "matchedSkills": [],
+      "applyLink": "https://in.linkedin.com/jobs/view/associate-qa-engineer-software-at-light-wonder-4487250348",
+      "cityPriority": 1,
+      "roleMatch": true,
+      "locationMatch": true,
+      "experienceMatch": true,
+      "qualifies": true,
+      "reasons": [
+        "Meets current matching criteria"
+      ]
+    },
+    {
+      "title": "Quality Assurance (QA) Engineer Plastic & Rubber Components",
+      "company": "Capgemini",
+      "location": "Bengaluru, Karnataka",
+      "matchScore": 65,
+      "matchedSkills": [],
+      "applyLink": "https://www.shine.com/jobs/quality-assurance-qa-engineer-plastic-rubber-components/capgemini/20280253",
+      "cityPriority": 1,
       "roleMatch": true,
       "locationMatch": true,
       "experienceMatch": true,
